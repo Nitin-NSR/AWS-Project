@@ -286,22 +286,17 @@ Results
 AWS-High-Availability-Infrastructure
 │
 ├── README.md
-├── screenshots/
-│   ├── vpc.png
-│   ├── subnet.png
-│   ├── igw.png
-│   ├── ec2.png
-│   ├── alb.png
-│   ├── autoscaling.png
-│   ├── cloudwatch.png
-│   ├── sns.png
-│   ├── s3.png
-│   └── architecture.png
-│
-└── website/
-    ├── index.html
-    ├── style.css
-    └── images/
+├── NITIN_AWS_Projects.docx
+    ├── vpc.png
+    ├── subnet.png
+    ├── igw.png
+    ├── ec2.png
+    ├── alb.png
+    ├── autoscaling.png
+    ├── cloudwatch.png
+    ├── sns.png
+    ├── s3.png
+    └── architecture.png
 ```
 
 ---
